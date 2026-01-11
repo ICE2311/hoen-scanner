@@ -18,7 +18,7 @@ public class HoenScannerApplication extends Application<HoenScannerConfiguration
 
     @Override
     public String getName() {
-        return "hoen-scanne";
+        return "hoen-scanner";
     }
 
     @Override
